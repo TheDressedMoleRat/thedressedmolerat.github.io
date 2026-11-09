@@ -124,6 +124,7 @@ Click me click me click me!!
 She 󱥰 on my 󱥊 til I 󱤜
 She 󱦅 on my 󱦀 til I 󱥋
 She 󱤵 on my 󱤳 til I 󱥾
+Rock? More like squinchent.
 This is the last splash text so if you click it you'll loop around to the first one!`.split("\n").slice(1)
 
 let splash_index = 0;
