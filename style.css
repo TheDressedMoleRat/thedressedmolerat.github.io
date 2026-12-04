@@ -11,6 +11,7 @@
 	--body_font: Comic Sans MS, Comic Neue, cursive, sans-serif;
 	--body_weight: 700;
 	--heading_font: Comic Sans MS, Comic Neue, cursive, sans-serif;
+	--heading_weight: 700;
 	--box_rounding: 0px;
 	--bg_image: url(/media/images/backgrounds/pink.webp);
 	--bg_animation: 6s linear infinite bg;
@@ -45,7 +46,7 @@ li {
 
 h1, h2, h3 { 
 	font-family: var(--heading_font); 
-	font-weight: normal;
+	font-weight: var(--heading_weight);
 }
 
 h1 { 
