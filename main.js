@@ -105,6 +105,7 @@ Ohhh! It's me, Madi! So sorry I died.
 That feeling when you <q>drill into it, and drain every last drop of fluid</q>
 Flip a ollie for da girls
 ona li mijomi e akesi!!!!!!!!!
+I feel like mr laugh
 Being hard to believe, after allegedly trying to go back to repeatedly inspiring fear using rag-tag groups of suspicious-looking clowns, despite resistance.
 Just musing in my Brandity Brand Cocoon™
 Can English stop with -ous please?
@@ -125,6 +126,8 @@ She 󱥰 on my 󱥊 til I 󱤜
 She 󱦅 on my 󱦀 til I 󱥋
 She 󱤵 on my 󱤳 til I 󱥾
 Rock? More like squinchent.
+I feel like a he/they-heifer
+Would you choose hung over hung over?
 This is the last splash text so if you click it you'll loop around to the first one!`.split("\n").slice(1)
 
 let splash_index = 0;
@@ -139,9 +142,9 @@ const theme_dicts = [
 		links: '#00abff',
 		splash: '#ff95bd',
 		button_text: 'white',
-		body_font: "Comic Neue, cursive, sans-serif",
+		body_font: "Comic Neue, sans-serif",
 		body_weight: "700",
-		heading_font: "Comic Neue, cursive, sans-serif",
+		heading_font: "Comic Neue, sans-serif",
 		heading_weight: "700",
 		box_rounding: "0px",
 		bg_image:"url(/media/images/backgrounds/pink.webp)",
